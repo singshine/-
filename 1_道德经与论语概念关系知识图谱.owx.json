@@ -1,0 +1,2258 @@
+{
+  "_comment": "Created with OWL2VOWL (version 0.3.7), http://vowl.visualdataweb.org [Additional Information added by WebVOWL Exporter Version: 1.1.7]",
+  "header": {
+    "languages": [
+      "undefined"
+    ],
+    "baseIris": [
+      "http://example.org/ontology",
+      "http://www.w3.org/2000/01/rdf-schema",
+      "http://www.w3.org/2001/XMLSchema"
+    ],
+    "prefixList": {
+      "owl": "http://www.w3.org/2002/07/owl#",
+      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "": "http://example.org/ontology",
+      "xml": "http://www.w3.org/XML/1998/namespace",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+    },
+    "iri": "http://example.org/ontology",
+    "comments": {
+      "undefined": "《论语》与《道德经》概念本体"
+    }
+  },
+  "namespace": [],
+  "settings": {
+    "global": {
+      "zoom": "0.13",
+      "translation": [
+        240.18,
+        166.2
+      ],
+      "paused": false
+    },
+    "gravity": {
+      "classDistance": 200,
+      "datatypeDistance": 120
+    },
+    "filter": {
+      "checkBox": [
+        {
+          "id": "datatypeFilterCheckbox",
+          "checked": false
+        },
+        {
+          "id": "objectPropertyFilterCheckbox",
+          "checked": false
+        },
+        {
+          "id": "subclassFilterCheckbox",
+          "checked": false
+        },
+        {
+          "id": "disjointFilterCheckbox",
+          "checked": true
+        },
+        {
+          "id": "setoperatorFilterCheckbox",
+          "checked": false
+        }
+      ],
+      "degreeSliderValue": "0"
+    },
+    "modes": {
+      "checkBox": [
+        {
+          "id": "pickandpinModuleCheckbox",
+          "checked": false
+        },
+        {
+          "id": "nodescalingModuleCheckbox",
+          "checked": true
+        },
+        {
+          "id": "compactnotationModuleCheckbox",
+          "checked": false
+        },
+        {
+          "id": "colorexternalsModuleCheckbox",
+          "checked": true
+        }
+      ],
+      "colorSwitchState": false
+    }
+  },
+  "class": [
+    {
+      "id": "0",
+      "type": "owl:Class"
+    },
+    {
+      "id": "4",
+      "type": "owl:Thing"
+    },
+    {
+      "id": "11",
+      "type": "owl:Class"
+    },
+    {
+      "id": "3",
+      "type": "owl:Class"
+    },
+    {
+      "id": "10",
+      "type": "owl:Class"
+    },
+    {
+      "id": "22",
+      "type": "owl:Class"
+    },
+    {
+      "id": "13",
+      "type": "owl:Class"
+    },
+    {
+      "id": "6",
+      "type": "rdfs:Datatype"
+    },
+    {
+      "id": "21",
+      "type": "rdfs:Datatype"
+    },
+    {
+      "id": "25",
+      "type": "owl:Class"
+    },
+    {
+      "id": "26",
+      "type": "owl:Class"
+    },
+    {
+      "id": "1",
+      "type": "owl:Class"
+    },
+    {
+      "id": "27",
+      "type": "owl:Class"
+    },
+    {
+      "id": "17",
+      "type": "owl:Class"
+    },
+    {
+      "id": "15",
+      "type": "owl:Class"
+    },
+    {
+      "id": "23",
+      "type": "owl:Class"
+    },
+    {
+      "id": "8",
+      "type": "owl:Class"
+    },
+    {
+      "id": "31",
+      "type": "owl:Class"
+    },
+    {
+      "id": "19",
+      "type": "owl:Class"
+    },
+    {
+      "id": "32",
+      "type": "owl:Class"
+    }
+  ],
+  "classAttribute": [
+    {
+      "id": "0",
+      "iri": "http://example.org/ontology#礼",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "礼"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#爱",
+          "labels": {
+            "IRI-based": "爱",
+            "undefined": "爱"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#反坫",
+          "labels": {
+            "IRI-based": "反坫",
+            "undefined": "反坫"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#禘",
+          "labels": {
+            "IRI-based": "禘",
+            "undefined": "禘"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#郁郁",
+          "labels": {
+            "IRI-based": "郁郁",
+            "undefined": "郁郁"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#齐",
+          "labels": {
+            "IRI-based": "齐",
+            "undefined": "齐"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#科",
+          "labels": {
+            "IRI-based": "科",
+            "undefined": "科"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#木铎",
+          "labels": {
+            "IRI-based": "木铎",
+            "undefined": "木铎"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#饩羊",
+          "labels": {
+            "IRI-based": "饩羊",
+            "undefined": "饩羊"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#揖",
+          "labels": {
+            "IRI-based": "揖",
+            "undefined": "揖"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#克己复礼",
+          "labels": {
+            "IRI-based": "克己复礼",
+            "undefined": "克己复礼"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#告朔",
+          "labels": {
+            "IRI-based": "告朔",
+            "undefined": "告朔"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#射",
+          "labels": {
+            "IRI-based": "射",
+            "undefined": "射"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#太庙",
+          "labels": {
+            "IRI-based": "太庙",
+            "undefined": "太庙"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#树塞门",
+          "labels": {
+            "IRI-based": "树塞门",
+            "undefined": "树塞门"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#八佾",
+          "labels": {
+            "IRI-based": "八佾",
+            "undefined": "八佾"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#灌",
+          "labels": {
+            "IRI-based": "灌",
+            "undefined": "灌"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#天",
+          "labels": {
+            "IRI-based": "天",
+            "undefined": "天"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#旅",
+          "labels": {
+            "IRI-based": "旅",
+            "undefined": "旅"
+          }
+        }
+      ],
+      "pos": [
+        562.09,
+        341.49
+      ]
+    },
+    {
+      "id": "4",
+      "iri": "http://www.w3.org/2002/07/owl#Thing",
+      "baseIri": "http://owl2vowl.de",
+      "label": {
+        "undefined": "Thing"
+      },
+      "pos": [
+        571.21,
+        -314.21
+      ]
+    },
+    {
+      "id": "11",
+      "iri": "http://example.org/ontology#治学方式",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "治学方式"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#作",
+          "labels": {
+            "IRI-based": "作",
+            "undefined": "作"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#述",
+          "labels": {
+            "IRI-based": "述",
+            "undefined": "述"
+          }
+        }
+      ],
+      "pos": [
+        568.68,
+        922.68
+      ]
+    },
+    {
+      "id": "3",
+      "iri": "http://example.org/ontology#德",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "德",
+        "undefined": "德"
+      },
+      "comment": {
+        "undefined": "得道于心。"
+      },
+      "annotations": {
+        "ontology来源": [
+          {
+            "identifier": "ontology来源",
+            "language": "undefined",
+            "value": "论语",
+            "type": "label"
+          }
+        ]
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#兴",
+          "labels": {
+            "IRI-based": "兴",
+            "undefined": "兴"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#艺",
+          "labels": {
+            "IRI-based": "艺",
+            "undefined": "艺"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#闻",
+          "labels": {
+            "IRI-based": "闻",
+            "undefined": "闻"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#临事而惧",
+          "labels": {
+            "IRI-based": "临事而惧",
+            "undefined": "临事而惧"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#修慝",
+          "labels": {
+            "IRI-based": "修慝",
+            "undefined": "修慝"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#长戚戚",
+          "labels": {
+            "IRI-based": "长戚戚",
+            "undefined": "长戚戚"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#达",
+          "labels": {
+            "IRI-based": "达",
+            "undefined": "达"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#观",
+          "labels": {
+            "IRI-based": "观",
+            "undefined": "观"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#夭夭",
+          "labels": {
+            "IRI-based": "夭夭",
+            "undefined": "夭夭"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#恒",
+          "labels": {
+            "IRI-based": "恒",
+            "undefined": "恒"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#弗畔",
+          "labels": {
+            "IRI-based": "弗畔",
+            "undefined": "弗畔"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#申申",
+          "labels": {
+            "IRI-based": "申申",
+            "undefined": "申申"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#远",
+          "labels": {
+            "IRI-based": "远",
+            "undefined": "远"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#暴虎冯河",
+          "labels": {
+            "IRI-based": "暴虎冯河",
+            "undefined": "暴虎冯河"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#孙",
+          "labels": {
+            "IRI-based": "孙",
+            "undefined": "孙"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#讥",
+          "labels": {
+            "IRI-based": "讥",
+            "undefined": "讥"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#崇德",
+          "labels": {
+            "IRI-based": "崇德",
+            "undefined": "崇德"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#信",
+          "labels": {
+            "IRI-based": "信",
+            "undefined": "信"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#下人",
+          "labels": {
+            "IRI-based": "下人",
+            "undefined": "下人"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#先事后得",
+          "labels": {
+            "IRI-based": "先事后得",
+            "undefined": "先事后得"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#忠",
+          "labels": {
+            "IRI-based": "忠",
+            "undefined": "忠"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#不保其往",
+          "labels": {
+            "IRI-based": "不保其往",
+            "undefined": "不保其往"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#洁己",
+          "labels": {
+            "IRI-based": "洁己",
+            "undefined": "洁己"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#坦荡荡",
+          "labels": {
+            "IRI-based": "坦荡荡",
+            "undefined": "坦荡荡"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#怨",
+          "labels": {
+            "IRI-based": "怨",
+            "undefined": "怨"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#群",
+          "labels": {
+            "IRI-based": "群",
+            "undefined": "群"
+          }
+        }
+      ],
+      "pos": [
+        21.99,
+        305.55
+      ]
+    },
+    {
+      "id": "10",
+      "iri": "http://example.org/ontology#民族观念",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "民族观念"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#夷狄",
+          "labels": {
+            "IRI-based": "夷狄",
+            "undefined": "夷狄"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#诸夏",
+          "labels": {
+            "IRI-based": "诸夏",
+            "undefined": "诸夏"
+          }
+        }
+      ],
+      "pos": [
+        -26.71,
+        868.06
+      ]
+    },
+    {
+      "id": "22",
+      "iri": "http://example.org/ontology#无道",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "无道"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#不言之教",
+          "labels": {
+            "IRI-based": "不言之教",
+            "undefined": "不言之教"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#辱",
+          "labels": {
+            "IRI-based": "辱",
+            "undefined": "辱"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#兵",
+          "labels": {
+            "IRI-based": "兵",
+            "undefined": "兵"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#智慧",
+          "labels": {
+            "IRI-based": "智慧",
+            "undefined": "智慧"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#难得之货",
+          "labels": {
+            "IRI-based": "难得之货",
+            "undefined": "难得之货"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#圣智",
+          "labels": {
+            "IRI-based": "圣智",
+            "undefined": "圣智"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#争",
+          "labels": {
+            "IRI-based": "争",
+            "undefined": "争"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#驰骋畋猎",
+          "labels": {
+            "IRI-based": "驰骋畋猎",
+            "undefined": "驰骋畋猎"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#五色",
+          "labels": {
+            "IRI-based": "五色",
+            "undefined": "五色"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#察察",
+          "labels": {
+            "IRI-based": "察察",
+            "undefined": "察察"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#五音",
+          "labels": {
+            "IRI-based": "五音",
+            "undefined": "五音"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#五味",
+          "labels": {
+            "IRI-based": "五味",
+            "undefined": "五味"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#大伪",
+          "labels": {
+            "IRI-based": "大伪",
+            "undefined": "大伪"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#取强",
+          "labels": {
+            "IRI-based": "取强",
+            "undefined": "取强"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#巧利",
+          "labels": {
+            "IRI-based": "巧利",
+            "undefined": "巧利"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#熙熙",
+          "labels": {
+            "IRI-based": "熙熙",
+            "undefined": "熙熙"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#乐杀人",
+          "labels": {
+            "IRI-based": "乐杀人",
+            "undefined": "乐杀人"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#胜",
+          "labels": {
+            "IRI-based": "胜",
+            "undefined": "胜"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#昭昭",
+          "labels": {
+            "IRI-based": "昭昭",
+            "undefined": "昭昭"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#早已",
+          "labels": {
+            "IRI-based": "早已",
+            "undefined": "早已"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#美",
+          "labels": {
+            "IRI-based": "美",
+            "undefined": "美"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#仁义",
+          "labels": {
+            "IRI-based": "仁义",
+            "undefined": "仁义"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#盗",
+          "labels": {
+            "IRI-based": "盗",
+            "undefined": "盗"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#宠",
+          "labels": {
+            "IRI-based": "宠",
+            "undefined": "宠"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#大患",
+          "labels": {
+            "IRI-based": "大患",
+            "undefined": "大患"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#贤",
+          "labels": {
+            "IRI-based": "贤",
+            "undefined": "贤"
+          }
+        }
+      ],
+      "pos": [
+        -461.75,
+        -130.41
+      ]
+    },
+    {
+      "id": "13",
+      "iri": "http://example.org/ontology#仁",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "仁"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#归仁",
+          "labels": {
+            "IRI-based": "归仁",
+            "undefined": "归仁"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#为之",
+          "labels": {
+            "IRI-based": "为之",
+            "undefined": "为之"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#彻",
+          "labels": {
+            "IRI-based": "彻",
+            "undefined": "彻"
+          }
+        }
+      ],
+      "pos": [
+        676.17,
+        520
+      ]
+    },
+    {
+      "id": "6",
+      "iri": "http://www.w3.org/2001/XMLSchema#string",
+      "baseIri": "http://www.w3.org/2001/XMLSchema",
+      "label": {
+        "IRI-based": "string"
+      },
+      "attributes": [
+        "datatype"
+      ],
+      "pos": [
+        753.18,
+        -169.63
+      ]
+    },
+    {
+      "id": "21",
+      "iri": "http://www.w3.org/2001/XMLSchema#string",
+      "baseIri": "http://www.w3.org/2001/XMLSchema",
+      "label": {
+        "IRI-based": "string"
+      },
+      "attributes": [
+        "datatype"
+      ],
+      "pos": [
+        365.87,
+        -419.23
+      ]
+    },
+    {
+      "id": "25",
+      "iri": "http://example.org/ontology#鬼神观念",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "鬼神观念"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#神祇",
+          "labels": {
+            "IRI-based": "神祇",
+            "undefined": "神祇"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#请祷",
+          "labels": {
+            "IRI-based": "请祷",
+            "undefined": "请祷"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#灶",
+          "labels": {
+            "IRI-based": "灶",
+            "undefined": "灶"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#诔",
+          "labels": {
+            "IRI-based": "诔",
+            "undefined": "诔"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#奥",
+          "labels": {
+            "IRI-based": "奥",
+            "undefined": "奥"
+          }
+        }
+      ],
+      "pos": [
+        687.78,
+        727.08
+      ]
+    },
+    {
+      "id": "26",
+      "iri": "http://example.org/ontology#社会治理理念",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "社会治理理念"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#太上",
+          "labels": {
+            "IRI-based": "太上",
+            "undefined": "太上"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#悠兮",
+          "labels": {
+            "IRI-based": "悠兮",
+            "undefined": "悠兮"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#贵言",
+          "labels": {
+            "IRI-based": "贵言",
+            "undefined": "贵言"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#不知有之",
+          "labels": {
+            "IRI-based": "不知有之",
+            "undefined": "不知有之"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#大道",
+          "labels": {
+            "IRI-based": "大道",
+            "undefined": "大道"
+          }
+        }
+      ],
+      "pos": [
+        -688.55,
+        -178.15
+      ]
+    },
+    {
+      "id": "1",
+      "iri": "http://example.org/ontology#论语",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "论语"
+      },
+      "pos": [
+        296.44,
+        643.03
+      ]
+    },
+    {
+      "id": "27",
+      "iri": "http://example.org/ontology#道的特征",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "道的特征"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#寂",
+          "labels": {
+            "IRI-based": "寂",
+            "undefined": "寂"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#微",
+          "labels": {
+            "IRI-based": "微",
+            "undefined": "微"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#逝",
+          "labels": {
+            "IRI-based": "逝",
+            "undefined": "逝"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#汜",
+          "labels": {
+            "IRI-based": "汜",
+            "undefined": "汜"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#希",
+          "labels": {
+            "IRI-based": "希",
+            "undefined": "希"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#湛",
+          "labels": {
+            "IRI-based": "湛",
+            "undefined": "湛"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#渊",
+          "labels": {
+            "IRI-based": "渊",
+            "undefined": "渊"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#夷",
+          "labels": {
+            "IRI-based": "夷",
+            "undefined": "夷"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#大",
+          "labels": {
+            "IRI-based": "大",
+            "undefined": "大"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#周行不殆",
+          "labels": {
+            "IRI-based": "周行不殆",
+            "undefined": "周行不殆"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#寥",
+          "labels": {
+            "IRI-based": "寥",
+            "undefined": "寥"
+          }
+        }
+      ],
+      "pos": [
+        -798.01,
+        556.06
+      ]
+    },
+    {
+      "id": "17",
+      "iri": "http://example.org/ontology#法律观念",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "法律观念"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#使无讼",
+          "labels": {
+            "IRI-based": "使无讼",
+            "undefined": "使无讼"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#听讼",
+          "labels": {
+            "IRI-based": "听讼",
+            "undefined": "听讼"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#片言",
+          "labels": {
+            "IRI-based": "片言",
+            "undefined": "片言"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#折狱",
+          "labels": {
+            "IRI-based": "折狱",
+            "undefined": "折狱"
+          }
+        }
+      ],
+      "pos": [
+        277,
+        258.02
+      ]
+    },
+    {
+      "id": "15",
+      "iri": "http://example.org/ontology#乐",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "乐"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#翕",
+          "labels": {
+            "IRI-based": "翕",
+            "undefined": "翕"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#善",
+          "labels": {
+            "IRI-based": "善",
+            "undefined": "善"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#韶",
+          "labels": {
+            "IRI-based": "韶",
+            "undefined": "韶"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#大师",
+          "labels": {
+            "IRI-based": "大师",
+            "undefined": "大师"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#从",
+          "labels": {
+            "IRI-based": "从",
+            "undefined": "从"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#绎",
+          "labels": {
+            "IRI-based": "绎",
+            "undefined": "绎"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#美",
+          "labels": {
+            "IRI-based": "美",
+            "undefined": "美"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#纯",
+          "labels": {
+            "IRI-based": "纯",
+            "undefined": "纯"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#皦",
+          "labels": {
+            "IRI-based": "皦",
+            "undefined": "皦"
+          }
+        }
+      ],
+      "pos": [
+        128.32,
+        1009.32
+      ]
+    },
+    {
+      "id": "23",
+      "iri": "http://example.org/ontology#道德经",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "道德经"
+      },
+      "pos": [
+        -685.47,
+        193.94
+      ]
+    },
+    {
+      "id": "8",
+      "iri": "http://example.org/ontology#教育理念",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "教育理念"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#愤",
+          "labels": {
+            "IRI-based": "愤",
+            "undefined": "愤"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#悱",
+          "labels": {
+            "IRI-based": "悱",
+            "undefined": "悱"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#行",
+          "labels": {
+            "IRI-based": "行",
+            "undefined": "行"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#文",
+          "labels": {
+            "IRI-based": "文",
+            "undefined": "文"
+          }
+        }
+      ],
+      "pos": [
+        358.42,
+        1033.11
+      ]
+    },
+    {
+      "id": "31",
+      "iri": "http://example.org/ontology#道的要求",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "道的要求"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#已",
+          "labels": {
+            "IRI-based": "已",
+            "undefined": "已"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#善为道者",
+          "labels": {
+            "IRI-based": "善为道者",
+            "undefined": "善为道者"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#善行",
+          "labels": {
+            "IRI-based": "善行",
+            "undefined": "善行"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#无身",
+          "labels": {
+            "IRI-based": "无身",
+            "undefined": "无身"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#犹",
+          "labels": {
+            "IRI-based": "犹",
+            "undefined": "犹"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#澹",
+          "labels": {
+            "IRI-based": "澹",
+            "undefined": "澹"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#袭明",
+          "labels": {
+            "IRI-based": "袭明",
+            "undefined": "袭明"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#混",
+          "labels": {
+            "IRI-based": "混",
+            "undefined": "混"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#旷",
+          "labels": {
+            "IRI-based": "旷",
+            "undefined": "旷"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#无忧",
+          "labels": {
+            "IRI-based": "无忧",
+            "undefined": "无忧"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#抱一",
+          "labels": {
+            "IRI-based": "抱一",
+            "undefined": "抱一"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#不辞",
+          "labels": {
+            "IRI-based": "不辞",
+            "undefined": "不辞"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#不为主",
+          "labels": {
+            "IRI-based": "不为主",
+            "undefined": "不为主"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#混成",
+          "labels": {
+            "IRI-based": "混成",
+            "undefined": "混成"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#泊",
+          "labels": {
+            "IRI-based": "泊",
+            "undefined": "泊"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#不可长保",
+          "labels": {
+            "IRI-based": "不可长保",
+            "undefined": "不可长保"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#上善",
+          "labels": {
+            "IRI-based": "上善",
+            "undefined": "上善"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#善言",
+          "labels": {
+            "IRI-based": "善言",
+            "undefined": "善言"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#飂",
+          "labels": {
+            "IRI-based": "飂",
+            "undefined": "飂"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#有何患",
+          "labels": {
+            "IRI-based": "有何患",
+            "undefined": "有何患"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#少私寡欲",
+          "labels": {
+            "IRI-based": "少私寡欲",
+            "undefined": "少私寡欲"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#涤除玄鉴",
+          "labels": {
+            "IRI-based": "涤除玄鉴",
+            "undefined": "涤除玄鉴"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#静",
+          "labels": {
+            "IRI-based": "静",
+            "undefined": "静"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#专气",
+          "labels": {
+            "IRI-based": "专气",
+            "undefined": "专气"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#虚",
+          "labels": {
+            "IRI-based": "虚",
+            "undefined": "虚"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#昏昏",
+          "labels": {
+            "IRI-based": "昏昏",
+            "undefined": "昏昏"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#不道",
+          "labels": {
+            "IRI-based": "不道",
+            "undefined": "不道"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#闷闷",
+          "labels": {
+            "IRI-based": "闷闷",
+            "undefined": "闷闷"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#善数",
+          "labels": {
+            "IRI-based": "善数",
+            "undefined": "善数"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#善闭",
+          "labels": {
+            "IRI-based": "善闭",
+            "undefined": "善闭"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#法",
+          "labels": {
+            "IRI-based": "法",
+            "undefined": "法"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#善结",
+          "labels": {
+            "IRI-based": "善结",
+            "undefined": "善结"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#涣",
+          "labels": {
+            "IRI-based": "涣",
+            "undefined": "涣"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#揣而锐之",
+          "labels": {
+            "IRI-based": "揣而锐之",
+            "undefined": "揣而锐之"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#豫",
+          "labels": {
+            "IRI-based": "豫",
+            "undefined": "豫"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#持而盈之",
+          "labels": {
+            "IRI-based": "持而盈之",
+            "undefined": "持而盈之"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#无为",
+          "labels": {
+            "IRI-based": "无为",
+            "undefined": "无为"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#君子",
+          "labels": {
+            "IRI-based": "君子",
+            "undefined": "君子"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#未兆",
+          "labels": {
+            "IRI-based": "未兆",
+            "undefined": "未兆"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#俨",
+          "labels": {
+            "IRI-based": "俨",
+            "undefined": "俨"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#载营魄",
+          "labels": {
+            "IRI-based": "载营魄",
+            "undefined": "载营魄"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#见素抱朴",
+          "labels": {
+            "IRI-based": "见素抱朴",
+            "undefined": "见素抱朴"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#敦",
+          "labels": {
+            "IRI-based": "敦",
+            "undefined": "敦"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#不有",
+          "labels": {
+            "IRI-based": "不有",
+            "undefined": "不有"
+          }
+        }
+      ],
+      "pos": [
+        -322.78,
+        71.65
+      ]
+    },
+    {
+      "id": "19",
+      "iri": "http://example.org/ontology#不仁",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "不仁"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#肤受之愬",
+          "labels": {
+            "IRI-based": "肤受之愬",
+            "undefined": "肤受之愬"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#忿戾",
+          "labels": {
+            "IRI-based": "忿戾",
+            "undefined": "忿戾"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#惑",
+          "labels": {
+            "IRI-based": "惑",
+            "undefined": "惑"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#贼",
+          "labels": {
+            "IRI-based": "贼",
+            "undefined": "贼"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#徼",
+          "labels": {
+            "IRI-based": "徼",
+            "undefined": "徼"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#愚",
+          "labels": {
+            "IRI-based": "愚",
+            "undefined": "愚"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#窒",
+          "labels": {
+            "IRI-based": "窒",
+            "undefined": "窒"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#肆",
+          "labels": {
+            "IRI-based": "肆",
+            "undefined": "肆"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#讦",
+          "labels": {
+            "IRI-based": "讦",
+            "undefined": "讦"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#狂",
+          "labels": {
+            "IRI-based": "狂",
+            "undefined": "狂"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#色厉而内荏",
+          "labels": {
+            "IRI-based": "色厉而内荏",
+            "undefined": "色厉而内荏"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#迷其邦",
+          "labels": {
+            "IRI-based": "迷其邦",
+            "undefined": "迷其邦"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#浸润之谮",
+          "labels": {
+            "IRI-based": "浸润之谮",
+            "undefined": "浸润之谮"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#讪",
+          "labels": {
+            "IRI-based": "讪",
+            "undefined": "讪"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#穿窬",
+          "labels": {
+            "IRI-based": "穿窬",
+            "undefined": "穿窬"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#二",
+          "labels": {
+            "IRI-based": "二",
+            "undefined": "二"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#绞",
+          "labels": {
+            "IRI-based": "绞",
+            "undefined": "绞"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#廉",
+          "labels": {
+            "IRI-based": "廉",
+            "undefined": "廉"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#荡",
+          "labels": {
+            "IRI-based": "荡",
+            "undefined": "荡"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#鄙夫",
+          "labels": {
+            "IRI-based": "鄙夫",
+            "undefined": "鄙夫"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#宿诺",
+          "labels": {
+            "IRI-based": "宿诺",
+            "undefined": "宿诺"
+          }
+        }
+      ],
+      "pos": [
+        -102.39,
+        660.66
+      ]
+    },
+    {
+      "id": "32",
+      "iri": "http://example.org/ontology#道的理念",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "道的理念"
+      },
+      "individuals": [
+        {
+          "iri": "http://example.org/ontology#天门",
+          "labels": {
+            "IRI-based": "天门",
+            "undefined": "天门"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#朴",
+          "labels": {
+            "IRI-based": "朴",
+            "undefined": "朴"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#冲",
+          "labels": {
+            "IRI-based": "冲",
+            "undefined": "冲"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#谷神",
+          "labels": {
+            "IRI-based": "谷神",
+            "undefined": "谷神"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#名",
+          "labels": {
+            "IRI-based": "名",
+            "undefined": "名"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#徼",
+          "labels": {
+            "IRI-based": "徼",
+            "undefined": "徼"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#妙",
+          "labels": {
+            "IRI-based": "妙",
+            "undefined": "妙"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#刍狗",
+          "labels": {
+            "IRI-based": "刍狗",
+            "undefined": "刍狗"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#道",
+          "labels": {
+            "IRI-based": "道",
+            "undefined": "道"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#玄",
+          "labels": {
+            "IRI-based": "玄",
+            "undefined": "玄"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#橐龠",
+          "labels": {
+            "IRI-based": "橐龠",
+            "undefined": "橐龠"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#玄牝",
+          "labels": {
+            "IRI-based": "玄牝",
+            "undefined": "玄牝"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#开阖",
+          "labels": {
+            "IRI-based": "开阖",
+            "undefined": "开阖"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#浊",
+          "labels": {
+            "IRI-based": "浊",
+            "undefined": "浊"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#安",
+          "labels": {
+            "IRI-based": "安",
+            "undefined": "安"
+          }
+        },
+        {
+          "iri": "http://example.org/ontology#器",
+          "labels": {
+            "IRI-based": "器",
+            "undefined": "器"
+          }
+        }
+      ],
+      "pos": [
+        -566.17,
+        558.81
+      ]
+    }
+  ],
+  "property": [
+    {
+      "id": "2",
+      "type": "rdf:Property"
+    },
+    {
+      "id": "5",
+      "type": "owl:DatatypeProperty"
+    },
+    {
+      "id": "7",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "9",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "12",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "14",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "16",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "18",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "20",
+      "type": "owl:DatatypeProperty"
+    },
+    {
+      "id": "24",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "28",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "29",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "30",
+      "type": "owl:ObjectProperty"
+    },
+    {
+      "id": "33",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "34",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "35",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "36",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "37",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "38",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "39",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "40",
+      "type": "rdfs:subClassOf"
+    },
+    {
+      "id": "41",
+      "type": "rdfs:subClassOf"
+    }
+  ],
+  "propertyAttribute": [
+    {
+      "id": "2",
+      "label": {
+        "IRI-based": "2",
+        "undefined": "is a"
+      },
+      "attributes": [
+        "rdf"
+      ],
+      "domain": "3",
+      "range": "3",
+      "pos": [
+        -41.08,
+        160.25
+      ]
+    },
+    {
+      "id": "5",
+      "iri": "http://example.org/ontology#来源",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "来源",
+        "undefined": "来源"
+      },
+      "attributes": [
+        "datatype"
+      ],
+      "domain": "4",
+      "range": "6",
+      "pos": [
+        667.65,
+        -237.59
+      ]
+    },
+    {
+      "id": "7",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "8",
+      "range": "1",
+      "pos": [
+        326.03,
+        829.24
+      ]
+    },
+    {
+      "id": "9",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "10",
+      "range": "1",
+      "pos": [
+        140.52,
+        751.6
+      ]
+    },
+    {
+      "id": "12",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "13",
+      "range": "1",
+      "pos": [
+        478.65,
+        583.99
+      ]
+    },
+    {
+      "id": "14",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "15",
+      "range": "1",
+      "pos": [
+        217.26,
+        815.53
+      ]
+    },
+    {
+      "id": "16",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "17",
+      "range": "1",
+      "pos": [
+        287.17,
+        459.45
+      ]
+    },
+    {
+      "id": "18",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "19",
+      "range": "1",
+      "pos": [
+        111.88,
+        651.19
+      ]
+    },
+    {
+      "id": "20",
+      "iri": "http://example.org/ontology#定义",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "定义",
+        "undefined": "定义"
+      },
+      "attributes": [
+        "datatype"
+      ],
+      "domain": "4",
+      "range": "21",
+      "pos": [
+        464.96,
+        -368.55
+      ]
+    },
+    {
+      "id": "24",
+      "iri": "http://example.org/ontology#中性相对关系",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "中性相对关系",
+        "undefined": "中性相对关系"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "4",
+      "range": "4",
+      "pos": [
+        536.72,
+        -160.52
+      ]
+    },
+    {
+      "id": "28",
+      "iri": "http://example.org/ontology#评价对立关系",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "评价对立关系",
+        "undefined": "评价对立关系"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "4",
+      "range": "4",
+      "pos": [
+        577.32,
+        -471.84
+      ]
+    },
+    {
+      "id": "29",
+      "iri": "http://example.org/ontology#因果关系",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "因果关系",
+        "undefined": "因果关系"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "4",
+      "range": "4",
+      "pos": [
+        713.79,
+        -381.39
+      ]
+    },
+    {
+      "id": "30",
+      "iri": "http://example.org/ontology#并列关系",
+      "baseIri": "http://example.org/ontology",
+      "label": {
+        "IRI-based": "并列关系",
+        "undefined": "并列关系"
+      },
+      "attributes": [
+        "object"
+      ],
+      "domain": "4",
+      "range": "4",
+      "pos": [
+        425.89,
+        -249.76
+      ]
+    },
+    {
+      "id": "33",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "32",
+      "range": "23",
+      "pos": [
+        -630.12,
+        363.23
+      ]
+    },
+    {
+      "id": "34",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "26",
+      "range": "23",
+      "pos": [
+        -686.93,
+        17.56
+      ]
+    },
+    {
+      "id": "35",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "27",
+      "range": "23",
+      "pos": [
+        -738.05,
+        363.12
+      ]
+    },
+    {
+      "id": "36",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "3",
+      "range": "1",
+      "pos": [
+        169.11,
+        486.46
+      ]
+    },
+    {
+      "id": "37",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "31",
+      "range": "23",
+      "pos": [
+        -520.92,
+        138.46
+      ]
+    },
+    {
+      "id": "38",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "22",
+      "range": "23",
+      "pos": [
+        -582.52,
+        44.68
+      ]
+    },
+    {
+      "id": "39",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "0",
+      "range": "1",
+      "pos": [
+        419.83,
+        502.97
+      ]
+    },
+    {
+      "id": "40",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "11",
+      "range": "1",
+      "pos": [
+        427.75,
+        777.92
+      ]
+    },
+    {
+      "id": "41",
+      "label": "Subclass of",
+      "attributes": [
+        "object",
+        "anonymous"
+      ],
+      "domain": "25",
+      "range": "1",
+      "pos": [
+        482.66,
+        683.02
+      ]
+    }
+  ]
+}
